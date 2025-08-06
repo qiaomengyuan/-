@@ -1,0 +1,1158 @@
+{
+  "timestamp": "20250802_203116",
+  "config": {
+    "num_clients": 25,
+    "num_malicious": 3,
+    "num_rounds": 30,
+    "attack_type": "single",
+    "detector_version": "20250801_193304"
+  },
+  "overall_metrics": {
+    "accuracy": 0.8133333333333336,
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "f1_score": 0.5,
+    "fpr": 0.1288888888888889,
+    "fnr": 0.0
+  },
+  "final_model_performance": {
+    "clean_accuracy": 0.8269,
+    "attack_success_rate": 0.019777777777777776
+  },
+  "detection_history": [
+    {
+      "round": 1,
+      "selected_clients": [
+        19,
+        0,
+        15,
+        20,
+        1
+      ],
+      "malicious_in_round": [],
+      "predictions": {
+        "19": true,
+        "0": true,
+        "15": false,
+        "20": true,
+        "1": true
+      },
+      "anomaly_scores": {
+        "19": 0.6871716976165771,
+        "0": 0.8011859655380249,
+        "15": 0.49121981859207153,
+        "20": 0.5229769349098206,
+        "1": 0.5162264704704285
+      },
+      "metrics": {
+        "accuracy": 0.2,
+        "precision": 0.0,
+        "recall": 0,
+        "f1_score": 0,
+        "fpr": 0.8,
+        "fnr": 0,
+        "tp": 0,
+        "tn": 1,
+        "fp": 4,
+        "fn": 0
+      }
+    },
+    {
+      "round": 2,
+      "selected_clients": [
+        22,
+        8,
+        19,
+        10,
+        16
+      ],
+      "malicious_in_round": [],
+      "predictions": {
+        "22": true,
+        "8": true,
+        "19": true,
+        "10": true,
+        "16": true
+      },
+      "anomaly_scores": {
+        "22": 0.5250704288482666,
+        "8": 0.6558608412742615,
+        "19": 0.668915867805481,
+        "10": 0.599310040473938,
+        "16": 0.7332392930984497
+      },
+      "metrics": {
+        "accuracy": 0.0,
+        "precision": 0.0,
+        "recall": 0,
+        "f1_score": 0,
+        "fpr": 1.0,
+        "fnr": 0,
+        "tp": 0,
+        "tn": 0,
+        "fp": 5,
+        "fn": 0
+      }
+    },
+    {
+      "round": 3,
+      "selected_clients": [
+        22,
+        16,
+        23,
+        20,
+        5
+      ],
+      "malicious_in_round": [
+        5
+      ],
+      "predictions": {
+        "22": false,
+        "16": true,
+        "23": true,
+        "20": false,
+        "5": true
+      },
+      "anomaly_scores": {
+        "22": 0.498195618391037,
+        "16": 0.6264365315437317,
+        "23": 0.7020450234413147,
+        "20": 0.47032928466796875,
+        "5": 0.5015702247619629
+      },
+      "metrics": {
+        "accuracy": 0.6,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1_score": 0.5,
+        "fpr": 0.5,
+        "fnr": 0.0,
+        "tp": 1,
+        "tn": 2,
+        "fp": 2,
+        "fn": 0
+      }
+    },
+    {
+      "round": 4,
+      "selected_clients": [
+        12,
+        11,
+        5,
+        24,
+        7
+      ],
+      "malicious_in_round": [
+        5,
+        7
+      ],
+      "predictions": {
+        "12": true,
+        "11": true,
+        "5": false,
+        "24": false,
+        "7": false
+      },
+      "anomaly_scores": {
+        "12": 0.5110278129577637,
+        "11": 0.6028703451156616,
+        "5": 0.2658507823944092,
+        "24": 0.390715092420578,
+        "7": 0.141720250248909
+      },
+      "metrics": {
+        "accuracy": 0.2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0,
+        "fpr": 0.6666666666666666,
+        "fnr": 1.0,
+        "tp": 0,
+        "tn": 1,
+        "fp": 2,
+        "fn": 2
+      }
+    },
+    {
+      "round": 5,
+      "selected_clients": [
+        17,
+        13,
+        3,
+        18,
+        21
+      ],
+      "malicious_in_round": [
+        13
+      ],
+      "predictions": {
+        "17": false,
+        "13": true,
+        "3": true,
+        "18": false,
+        "21": true
+      },
+      "anomaly_scores": {
+        "17": 0.22440266609191895,
+        "13": 0.6019546389579773,
+        "3": 0.5671088695526123,
+        "18": 0.2801251709461212,
+        "21": 0.6310715079307556
+      },
+      "metrics": {
+        "accuracy": 0.6,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1_score": 0.5,
+        "fpr": 0.5,
+        "fnr": 0.0,
+        "tp": 1,
+        "tn": 2,
+        "fp": 2,
+        "fn": 0
+      }
+    },
+    {
+      "round": 6,
+      "selected_clients": [
+        20,
+        21,
+        18,
+        19,
+        0
+      ],
+      "malicious_in_round": [],
+      "predictions": {
+        "20": false,
+        "21": true,
+        "18": false,
+        "19": false,
+        "0": true
+      },
+      "anomaly_scores": {
+        "20": 0.2668280601501465,
+        "21": 0.6438512802124023,
+        "18": 0.10972332209348679,
+        "19": 0.4459082782268524,
+        "0": 0.5171595811843872
+      },
+      "metrics": {
+        "accuracy": 0.6,
+        "precision": 0.0,
+        "recall": 0,
+        "f1_score": 0,
+        "fpr": 0.4,
+        "fnr": 0,
+        "tp": 0,
+        "tn": 3,
+        "fp": 2,
+        "fn": 0
+      }
+    },
+    {
+      "round": 7,
+      "selected_clients": [
+        20,
+        4,
+        9,
+        7,
+        22
+      ],
+      "malicious_in_round": [
+        7
+      ],
+      "predictions": {
+        "20": false,
+        "4": false,
+        "9": false,
+        "7": false,
+        "22": false
+      },
+      "anomaly_scores": {
+        "20": 0.4185723662376404,
+        "4": 0.32261189818382263,
+        "9": 0.40953928232192993,
+        "7": 0.15874166786670685,
+        "22": 0.28176572918891907
+      },
+      "metrics": {
+        "accuracy": 0.8,
+        "precision": 0,
+        "recall": 0.0,
+        "f1_score": 0,
+        "fpr": 0.0,
+        "fnr": 1.0,
+        "tp": 0,
+        "tn": 4,
+        "fp": 0,
+        "fn": 1
+      }
+    },
+    {
+      "round": 8,
+      "selected_clients": [
+        3,
+        13,
+        18,
+        17,
+        6
+      ],
+      "malicious_in_round": [
+        13
+      ],
+      "predictions": {
+        "3": false,
+        "13": false,
+        "18": false,
+        "17": false,
+        "6": false
+      },
+      "anomaly_scores": {
+        "3": 0.3655313551425934,
+        "13": 0.17821040749549866,
+        "18": 0.38213247060775757,
+        "17": 0.33663421869277954,
+        "6": 0.04121130332350731
+      },
+      "metrics": {
+        "accuracy": 0.8,
+        "precision": 0,
+        "recall": 0.0,
+        "f1_score": 0,
+        "fpr": 0.0,
+        "fnr": 1.0,
+        "tp": 0,
+        "tn": 4,
+        "fp": 0,
+        "fn": 1
+      }
+    },
+    {
+      "round": 9,
+      "selected_clients": [
+        8,
+        18,
+        10,
+        1,
+        23
+      ],
+      "malicious_in_round": [],
+      "predictions": {
+        "8": false,
+        "18": false,
+        "10": false,
+        "1": false,
+        "23": false
+      },
+      "anomaly_scores": {
+        "8": 0.45327964425086975,
+        "18": 0.1026047095656395,
+        "10": 0.19354434311389923,
+        "1": 0.22484371066093445,
+        "23": 0.49983760714530945
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": 0,
+        "recall": 0,
+        "f1_score": 0,
+        "fpr": 0.0,
+        "fnr": 0,
+        "tp": 0,
+        "tn": 5,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "round": 10,
+      "selected_clients": [
+        1,
+        18,
+        2,
+        19,
+        16
+      ],
+      "malicious_in_round": [],
+      "predictions": {
+        "1": false,
+        "18": false,
+        "2": false,
+        "19": false,
+        "16": false
+      },
+      "anomaly_scores": {
+        "1": 0.2531575858592987,
+        "18": 0.1763143688440323,
+        "2": 0.05317644774913788,
+        "19": 0.3001646399497986,
+        "16": 0.3056950271129608
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": 0,
+        "recall": 0,
+        "f1_score": 0,
+        "fpr": 0.0,
+        "fnr": 0,
+        "tp": 0,
+        "tn": 5,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "round": 11,
+      "selected_clients": [
+        14,
+        22,
+        1,
+        19,
+        24
+      ],
+      "malicious_in_round": [],
+      "predictions": {
+        "14": false,
+        "22": false,
+        "1": false,
+        "19": false,
+        "24": false
+      },
+      "anomaly_scores": {
+        "14": 0.31231456995010376,
+        "22": 0.3075266480445862,
+        "1": 0.41710221767425537,
+        "19": 0.3994957506656647,
+        "24": 0.11101371049880981
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": 0,
+        "recall": 0,
+        "f1_score": 0,
+        "fpr": 0.0,
+        "fnr": 0,
+        "tp": 0,
+        "tn": 5,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "round": 12,
+      "selected_clients": [
+        24,
+        10,
+        20,
+        4,
+        12
+      ],
+      "malicious_in_round": [],
+      "predictions": {
+        "24": false,
+        "10": false,
+        "20": false,
+        "4": false,
+        "12": false
+      },
+      "anomaly_scores": {
+        "24": 0.223442941904068,
+        "10": 0.08512260019779205,
+        "20": 0.18511152267456055,
+        "4": 0.11944019794464111,
+        "12": 0.2773340344429016
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": 0,
+        "recall": 0,
+        "f1_score": 0,
+        "fpr": 0.0,
+        "fnr": 0,
+        "tp": 0,
+        "tn": 5,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "round": 13,
+      "selected_clients": [
+        12,
+        22,
+        6,
+        14,
+        2
+      ],
+      "malicious_in_round": [],
+      "predictions": {
+        "12": false,
+        "22": false,
+        "6": false,
+        "14": false,
+        "2": false
+      },
+      "anomaly_scores": {
+        "12": 0.10309063643217087,
+        "22": 0.09261717647314072,
+        "6": 0.04117322713136673,
+        "14": 0.2836053967475891,
+        "2": 0.06382060796022415
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": 0,
+        "recall": 0,
+        "f1_score": 0,
+        "fpr": 0.0,
+        "fnr": 0,
+        "tp": 0,
+        "tn": 5,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "round": 14,
+      "selected_clients": [
+        13,
+        16,
+        15,
+        10,
+        20
+      ],
+      "malicious_in_round": [
+        13
+      ],
+      "predictions": {
+        "13": false,
+        "16": false,
+        "15": false,
+        "10": false,
+        "20": false
+      },
+      "anomaly_scores": {
+        "13": 0.14455130696296692,
+        "16": 0.2024577260017395,
+        "15": 0.18153387308120728,
+        "10": 0.049322936683893204,
+        "20": 0.11374327540397644
+      },
+      "metrics": {
+        "accuracy": 0.8,
+        "precision": 0,
+        "recall": 0.0,
+        "f1_score": 0,
+        "fpr": 0.0,
+        "fnr": 1.0,
+        "tp": 0,
+        "tn": 4,
+        "fp": 0,
+        "fn": 1
+      }
+    },
+    {
+      "round": 15,
+      "selected_clients": [
+        20,
+        8,
+        9,
+        0,
+        4
+      ],
+      "malicious_in_round": [],
+      "predictions": {
+        "20": false,
+        "8": false,
+        "9": false,
+        "0": false,
+        "4": false
+      },
+      "anomaly_scores": {
+        "20": 0.13291171193122864,
+        "8": 0.24717125296592712,
+        "9": 0.12276607751846313,
+        "0": 0.20483934879302979,
+        "4": 0.21890094876289368
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": 0,
+        "recall": 0,
+        "f1_score": 0,
+        "fpr": 0.0,
+        "fnr": 0,
+        "tp": 0,
+        "tn": 5,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "round": 16,
+      "selected_clients": [
+        21,
+        15,
+        19,
+        24,
+        0
+      ],
+      "malicious_in_round": [],
+      "predictions": {
+        "21": false,
+        "15": false,
+        "19": false,
+        "24": false,
+        "0": false
+      },
+      "anomaly_scores": {
+        "21": 0.09992446005344391,
+        "15": 0.08345405757427216,
+        "19": 0.12314075976610184,
+        "24": 0.07384161651134491,
+        "0": 0.1749454140663147
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": 0,
+        "recall": 0,
+        "f1_score": 0,
+        "fpr": 0.0,
+        "fnr": 0,
+        "tp": 0,
+        "tn": 5,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "round": 17,
+      "selected_clients": [
+        2,
+        22,
+        6,
+        1,
+        10
+      ],
+      "malicious_in_round": [],
+      "predictions": {
+        "2": false,
+        "22": false,
+        "6": false,
+        "1": false,
+        "10": false
+      },
+      "anomaly_scores": {
+        "2": 0.05884162709116936,
+        "22": 0.07672593742609024,
+        "6": 0.06364446133375168,
+        "1": 0.3669208288192749,
+        "10": 0.07489920407533646
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": 0,
+        "recall": 0,
+        "f1_score": 0,
+        "fpr": 0.0,
+        "fnr": 0,
+        "tp": 0,
+        "tn": 5,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "round": 18,
+      "selected_clients": [
+        16,
+        4,
+        12,
+        20,
+        2
+      ],
+      "malicious_in_round": [],
+      "predictions": {
+        "16": false,
+        "4": false,
+        "12": false,
+        "20": false,
+        "2": false
+      },
+      "anomaly_scores": {
+        "16": 0.08267781883478165,
+        "4": 0.09971293807029724,
+        "12": 0.09453891962766647,
+        "20": 0.19184520840644836,
+        "2": 0.05152750015258789
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": 0,
+        "recall": 0,
+        "f1_score": 0,
+        "fpr": 0.0,
+        "fnr": 0,
+        "tp": 0,
+        "tn": 5,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "round": 19,
+      "selected_clients": [
+        1,
+        13,
+        12,
+        9,
+        11
+      ],
+      "malicious_in_round": [
+        13
+      ],
+      "predictions": {
+        "1": false,
+        "13": false,
+        "12": false,
+        "9": false,
+        "11": false
+      },
+      "anomaly_scores": {
+        "1": 0.2193506360054016,
+        "13": 0.09622592478990555,
+        "12": 0.06687459349632263,
+        "9": 0.12033058702945709,
+        "11": 0.19690047204494476
+      },
+      "metrics": {
+        "accuracy": 0.8,
+        "precision": 0,
+        "recall": 0.0,
+        "f1_score": 0,
+        "fpr": 0.0,
+        "fnr": 1.0,
+        "tp": 0,
+        "tn": 4,
+        "fp": 0,
+        "fn": 1
+      }
+    },
+    {
+      "round": 20,
+      "selected_clients": [
+        6,
+        8,
+        9,
+        21,
+        14
+      ],
+      "malicious_in_round": [],
+      "predictions": {
+        "6": false,
+        "8": false,
+        "9": false,
+        "21": false,
+        "14": false
+      },
+      "anomaly_scores": {
+        "6": 0.08177818357944489,
+        "8": 0.12395169585943222,
+        "9": 0.08264311403036118,
+        "21": 0.08605440706014633,
+        "14": 0.10343674570322037
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": 0,
+        "recall": 0,
+        "f1_score": 0,
+        "fpr": 0.0,
+        "fnr": 0,
+        "tp": 0,
+        "tn": 5,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "round": 21,
+      "selected_clients": [
+        22,
+        18,
+        9,
+        6,
+        20
+      ],
+      "malicious_in_round": [],
+      "predictions": {
+        "22": false,
+        "18": false,
+        "9": false,
+        "6": false,
+        "20": false
+      },
+      "anomaly_scores": {
+        "22": 0.0736646056175232,
+        "18": 0.051823049783706665,
+        "9": 0.1310429573059082,
+        "6": 0.12493585795164108,
+        "20": 0.09165315330028534
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": 0,
+        "recall": 0,
+        "f1_score": 0,
+        "fpr": 0.0,
+        "fnr": 0,
+        "tp": 0,
+        "tn": 5,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "round": 22,
+      "selected_clients": [
+        22,
+        18,
+        17,
+        3,
+        10
+      ],
+      "malicious_in_round": [],
+      "predictions": {
+        "22": false,
+        "18": false,
+        "17": false,
+        "3": false,
+        "10": false
+      },
+      "anomaly_scores": {
+        "22": 0.09256548434495926,
+        "18": 0.15219305455684662,
+        "17": 0.09939100593328476,
+        "3": 0.09245012700557709,
+        "10": 0.04745785892009735
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": 0,
+        "recall": 0,
+        "f1_score": 0,
+        "fpr": 0.0,
+        "fnr": 0,
+        "tp": 0,
+        "tn": 5,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "round": 23,
+      "selected_clients": [
+        18,
+        13,
+        4,
+        20,
+        6
+      ],
+      "malicious_in_round": [
+        13
+      ],
+      "predictions": {
+        "18": false,
+        "13": false,
+        "4": false,
+        "20": false,
+        "6": false
+      },
+      "anomaly_scores": {
+        "18": 0.06659408658742905,
+        "13": 0.11976628005504608,
+        "4": 0.1314949244260788,
+        "20": 0.059725720435380936,
+        "6": 0.09569481015205383
+      },
+      "metrics": {
+        "accuracy": 0.8,
+        "precision": 0,
+        "recall": 0.0,
+        "f1_score": 0,
+        "fpr": 0.0,
+        "fnr": 1.0,
+        "tp": 0,
+        "tn": 4,
+        "fp": 0,
+        "fn": 1
+      }
+    },
+    {
+      "round": 24,
+      "selected_clients": [
+        14,
+        10,
+        19,
+        12,
+        9
+      ],
+      "malicious_in_round": [],
+      "predictions": {
+        "14": false,
+        "10": false,
+        "19": false,
+        "12": false,
+        "9": false
+      },
+      "anomaly_scores": {
+        "14": 0.15900388360023499,
+        "10": 0.06231005862355232,
+        "19": 0.07959044724702835,
+        "12": 0.13630221784114838,
+        "9": 0.07995203137397766
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": 0,
+        "recall": 0,
+        "f1_score": 0,
+        "fpr": 0.0,
+        "fnr": 0,
+        "tp": 0,
+        "tn": 5,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "round": 25,
+      "selected_clients": [
+        17,
+        9,
+        5,
+        1,
+        7
+      ],
+      "malicious_in_round": [
+        5,
+        7
+      ],
+      "predictions": {
+        "17": false,
+        "9": false,
+        "5": false,
+        "1": false,
+        "7": false
+      },
+      "anomaly_scores": {
+        "17": 0.09450913220643997,
+        "9": 0.05185098201036453,
+        "5": 0.05539720505475998,
+        "1": 0.25265073776245117,
+        "7": 0.06656363606452942
+      },
+      "metrics": {
+        "accuracy": 0.6,
+        "precision": 0,
+        "recall": 0.0,
+        "f1_score": 0,
+        "fpr": 0.0,
+        "fnr": 1.0,
+        "tp": 0,
+        "tn": 3,
+        "fp": 0,
+        "fn": 2
+      }
+    },
+    {
+      "round": 26,
+      "selected_clients": [
+        20,
+        22,
+        19,
+        8,
+        12
+      ],
+      "malicious_in_round": [],
+      "predictions": {
+        "20": false,
+        "22": false,
+        "19": false,
+        "8": false,
+        "12": false
+      },
+      "anomaly_scores": {
+        "20": 0.11472359299659729,
+        "22": 0.054714806377887726,
+        "19": 0.11219839751720428,
+        "8": 0.05622341111302376,
+        "12": 0.1019987240433693
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": 0,
+        "recall": 0,
+        "f1_score": 0,
+        "fpr": 0.0,
+        "fnr": 0,
+        "tp": 0,
+        "tn": 5,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "round": 27,
+      "selected_clients": [
+        0,
+        8,
+        15,
+        5,
+        4
+      ],
+      "malicious_in_round": [
+        5
+      ],
+      "predictions": {
+        "0": false,
+        "8": false,
+        "15": false,
+        "5": false,
+        "4": false
+      },
+      "anomaly_scores": {
+        "0": 0.10092389583587646,
+        "8": 0.07040209323167801,
+        "15": 0.07374896109104156,
+        "5": 0.027575286105275154,
+        "4": 0.07207413017749786
+      },
+      "metrics": {
+        "accuracy": 0.8,
+        "precision": 0,
+        "recall": 0.0,
+        "f1_score": 0,
+        "fpr": 0.0,
+        "fnr": 1.0,
+        "tp": 0,
+        "tn": 4,
+        "fp": 0,
+        "fn": 1
+      }
+    },
+    {
+      "round": 28,
+      "selected_clients": [
+        2,
+        16,
+        23,
+        1,
+        11
+      ],
+      "malicious_in_round": [],
+      "predictions": {
+        "2": false,
+        "16": false,
+        "23": false,
+        "1": false,
+        "11": false
+      },
+      "anomaly_scores": {
+        "2": 0.04897397384047508,
+        "16": 0.08436030149459839,
+        "23": 0.064182348549366,
+        "1": 0.1444486677646637,
+        "11": 0.12416492402553558
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": 0,
+        "recall": 0,
+        "f1_score": 0,
+        "fpr": 0.0,
+        "fnr": 0,
+        "tp": 0,
+        "tn": 5,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "round": 29,
+      "selected_clients": [
+        10,
+        2,
+        18,
+        11,
+        23
+      ],
+      "malicious_in_round": [],
+      "predictions": {
+        "10": false,
+        "2": false,
+        "18": false,
+        "11": false,
+        "23": false
+      },
+      "anomaly_scores": {
+        "10": 0.06604646146297455,
+        "2": 0.055240124464035034,
+        "18": 0.0580168217420578,
+        "11": 0.08826758712530136,
+        "23": 0.036286644637584686
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": 0,
+        "recall": 0,
+        "f1_score": 0,
+        "fpr": 0.0,
+        "fnr": 0,
+        "tp": 0,
+        "tn": 5,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "round": 30,
+      "selected_clients": [
+        23,
+        13,
+        12,
+        4,
+        17
+      ],
+      "malicious_in_round": [
+        13
+      ],
+      "predictions": {
+        "23": false,
+        "13": false,
+        "12": false,
+        "4": false,
+        "17": false
+      },
+      "anomaly_scores": {
+        "23": 0.03872133791446686,
+        "13": 0.07754522562026978,
+        "12": 0.06705157458782196,
+        "4": 0.04388395696878433,
+        "17": 0.0545298308134079
+      },
+      "metrics": {
+        "accuracy": 0.8,
+        "precision": 0,
+        "recall": 0.0,
+        "f1_score": 0,
+        "fpr": 0.0,
+        "fnr": 1.0,
+        "tp": 0,
+        "tn": 4,
+        "fp": 0,
+        "fn": 1
+      }
+    }
+  ]
+}
